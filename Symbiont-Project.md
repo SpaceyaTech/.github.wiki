@@ -39,7 +39,7 @@ ACTIVE
 Date Project Owner joined SpaceYaTech
 May 2023
 About the Project Owner
-JD (John Dickerson) is a Brit who has relocated to Kenya and married a Kikuo.  JD has an interest in decentralised software that protects the freedoms of people and allows them to collaborate to achieve great things.  JD has worked in low latency trading platforms and dot com companies in Europe.  JD is currently trying to help young people set up software operations; find jobs and build experience.  JD has 20 years plus coding in Java.
+JD (John Dickerson) is a Brit who has relocated to Kenya and married a Kikuyu.  JD has an interest in decentralised software that protects the freedoms of people and allows them to collaborate to achieve great things.  JD has worked in low latency trading platforms and dot com companies in Europe.  JD is currently trying to help young people set up software operations; find jobs and build experience.  JD has 20 years plus coding in Java.
 
 Hobbies: 
 Software Dev
@@ -51,9 +51,10 @@ Runs a Reggae Sound System
 
 How to contact Product Owner
 [john.charles.dickerson@gmail.com](mailto:john.charles.dickerson@gmail.com)
+
 Whatsapp on: +254 705 841 834
-Project Owner git username
-javaspeak
+
+Project Owner git username: javaspeak
 Current Contributors
 JD (Project owner)
 Tech Stack
